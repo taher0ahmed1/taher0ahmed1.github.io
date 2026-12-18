@@ -1,0 +1,1385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Taher Ahmed | Marketing &amp; Brand Management Portfolio</title>
+  <meta name="description" content="Marketing, Brand Management, and Consumer Analytics portfolio of Taher Ahmed — BBA in Marketing (Minor in MIS), East West University, Dhaka." />
+  <meta property="og:title" content="Taher Ahmed — Marketing &amp; Brand Management Portfolio" />
+  <meta property="og:description" content="FMCG market modeling, SPSS 27 consumer research (n=300), brand launch planning, and case studies. Available immediately in Dhaka." />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #FAF8F4;
+      --surface: #FFFFFF;
+      --surface-alt: #F2EFE9;
+      --navy: #0F223D;
+      --navy-mid: #1F3B63;
+      --navy-soft: #E9EEF5;
+      --accent: #B9842F;
+      --accent-soft: #FBF4E7;
+      --text: #1B2430;
+      --muted: #5A6475;
+      --border: #E4DED4;
+      --radius: 14px;
+      --shadow-sm: 0 2px 10px rgba(15, 34, 61, 0.05);
+      --shadow-md: 0 12px 32px rgba(15, 34, 61, 0.10);
+      --maxw: 1120px;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    h1, h2, h3, h4 {
+      font-family: 'Plus Jakarta Sans', 'Inter', -apple-system, sans-serif;
+      color: var(--navy);
+      letter-spacing: -0.02em;
+      line-height: 1.2;
+    }
+
+    .tabular { font-variant-numeric: tabular-nums; }
+    a { color: inherit; text-decoration: none; }
+    .container { width: min(var(--maxw), calc(100% - 2rem)); margin: 0 auto; }
+
+    /* Nav */
+    header.site-nav {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(250, 248, 244, 0.92);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 64px;
+      gap: 1rem;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-weight: 800;
+      font-size: 1.02rem;
+      color: var(--navy);
+    }
+    .brand-mark {
+      width: 34px;
+      height: 34px;
+      border-radius: 9px;
+      background: var(--navy);
+      color: #fff;
+      display: grid;
+      place-items: center;
+      font-size: 0.85rem;
+      font-weight: 800;
+      border-bottom: 3px solid var(--accent);
+    }
+    nav.links {
+      display: flex;
+      align-items: center;
+      gap: 1.35rem;
+      font-size: 0.9rem;
+      font-weight: 500;
+      color: var(--muted);
+    }
+    nav.links a:hover, nav.links a.active { color: var(--navy); }
+    .nav-cta {
+      background: var(--navy);
+      color: #fff !important;
+      padding: 0.45rem 0.95rem;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 0.86rem;
+      transition: background 0.2s;
+    }
+    .nav-cta:hover { background: var(--navy-mid); }
+    .menu-btn {
+      display: none;
+      background: none;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 0.4rem 0.55rem;
+      color: var(--navy);
+      cursor: pointer;
+    }
+
+    /* Hero */
+    .hero {
+      padding: 3.75rem 0 2.75rem;
+      border-bottom: 1px solid var(--border);
+      background:
+        radial-gradient(circle at 88% 12%, rgba(185, 132, 47, 0.08), transparent 36%),
+        radial-gradient(circle at 12% 90%, rgba(15, 34, 61, 0.05), transparent 40%),
+        var(--bg);
+    }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.35fr 0.85fr;
+      gap: 2.25rem;
+      align-items: center;
+    }
+    .status-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--navy);
+      padding: 0.34rem 0.78rem;
+      border-radius: 999px;
+      font-size: 0.79rem;
+      font-weight: 600;
+      margin-bottom: 1.15rem;
+      box-shadow: var(--shadow-sm);
+    }
+    .status-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #1C8B5B;
+      box-shadow: 0 0 0 3px rgba(28, 139, 91, 0.16);
+    }
+    .hero h1 {
+      font-size: clamp(2rem, 4.1vw, 3rem);
+      font-weight: 800;
+      margin-bottom: 0.9rem;
+    }
+    .hero h1 span {
+      color: var(--accent);
+    }
+    .hero-sub {
+      font-size: 1.03rem;
+      color: var(--muted);
+      max-width: 58ch;
+      margin-bottom: 1.5rem;
+    }
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      margin-bottom: 1.65rem;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.45rem;
+      padding: 0.68rem 1.2rem;
+      border-radius: 10px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      cursor: pointer;
+      border: 1px solid transparent;
+      transition: transform 0.15s, background 0.2s, border-color 0.2s;
+    }
+    .btn:active { transform: translateY(1px); }
+    .btn-primary {
+      background: var(--navy);
+      color: #fff;
+    }
+    .btn-primary:hover { background: var(--navy-mid); }
+    .btn-outline {
+      background: var(--surface);
+      color: var(--navy);
+      border-color: var(--border);
+    }
+    .btn-outline:hover { border-color: var(--navy); }
+    .btn-ghost {
+      background: transparent;
+      color: var(--navy);
+      padding-left: 0.6rem;
+      padding-right: 0.6rem;
+    }
+    .btn-ghost:hover { color: var(--accent); }
+
+    .meta-strip {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.55rem 1.2rem;
+      font-size: 0.84rem;
+      color: var(--muted);
+    }
+    .meta-strip strong { color: var(--navy); font-weight: 600; }
+
+    /* Hero Snapshot Card */
+    .pitch-card {
+      background: var(--navy);
+      color: #FFFFFF;
+      border-radius: 18px;
+      padding: 1.6rem;
+      box-shadow: var(--shadow-md);
+      position: relative;
+      overflow: hidden;
+    }
+    .pitch-card::after {
+      content: "";
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 4px;
+      background: linear-gradient(90deg, var(--accent), #E0B66A);
+    }
+    .pitch-label {
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: #D7C299;
+      font-weight: 700;
+      margin-bottom: 0.9rem;
+    }
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0.85rem;
+    }
+    .kpi-box {
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.11);
+      border-radius: 11px;
+      padding: 0.85rem 0.9rem;
+    }
+    .kpi-val {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 1.38rem;
+      font-weight: 800;
+      color: #FFFFFF;
+      line-height: 1.15;
+    }
+    .kpi-lbl {
+      font-size: 0.76rem;
+      color: #C9D4E4;
+      margin-top: 0.25rem;
+      line-height: 1.35;
+    }
+    .pitch-foot {
+      margin-top: 1.1rem;
+      padding-top: 0.9rem;
+      border-top: 1px solid rgba(255, 255, 255, 0.12);
+      font-size: 0.8rem;
+      color: #D7E0EC;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    /* Sections */
+    section.block { padding: 3.25rem 0; }
+    section.block.alt {
+      background: var(--surface);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+    .sec-head {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 1rem;
+      margin-bottom: 1.75rem;
+    }
+    .eyebrow {
+      font-size: 0.74rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.11em;
+      color: var(--accent);
+      margin-bottom: 0.35rem;
+    }
+    .sec-head h2 { font-size: clamp(1.45rem, 2.6vw, 1.95rem); font-weight: 800; }
+    .sec-note { font-size: 0.9rem; color: var(--muted); max-width: 56ch; }
+
+    /* Filter Pills */
+    .filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.45rem;
+    }
+    .pill {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--muted);
+      padding: 0.4rem 0.85rem;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.18s;
+    }
+    .pill:hover { border-color: var(--navy); color: var(--navy); }
+    .pill.active {
+      background: var(--navy);
+      border-color: var(--navy);
+      color: #fff;
+    }
+
+    /* Project Cards */
+    .project-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 1.35rem;
+    }
+    .proj-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.45rem;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      gap: 0.95rem;
+      transition: transform 0.18s, box-shadow 0.2s, border-color 0.2s;
+    }
+    .proj-card:hover {
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-md);
+      border-color: #CFC7BA;
+    }
+    .proj-card.featured {
+      grid-column: span 2;
+      display: grid;
+      grid-template-columns: 1.05fr 0.95fr;
+      gap: 1.6rem;
+      align-items: center;
+    }
+    .proj-top {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.5rem;
+    }
+    .badge {
+      display: inline-block;
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.03em;
+      padding: 0.24rem 0.62rem;
+      border-radius: 6px;
+      text-transform: uppercase;
+    }
+    .badge-model { background: var(--navy-soft); color: var(--navy); }
+    .badge-research { background: #E9F3EF; color: #196244; }
+    .badge-concept { background: var(--accent-soft); color: #8A5E18; }
+    .badge-case { background: #EFECE6; color: #4A4338; }
+    .proj-date { font-size: 0.79rem; color: var(--muted); font-weight: 500; }
+    .proj-card h3 { font-size: 1.22rem; font-weight: 800; }
+    .proj-desc { font-size: 0.91rem; color: #344052; }
+    .proj-bullets {
+      list-style: none;
+      display: grid;
+      gap: 0.38rem;
+      font-size: 0.855rem;
+      color: var(--muted);
+    }
+    .proj-bullets li {
+      padding-left: 1rem;
+      position: relative;
+    }
+    .proj-bullets li::before {
+      content: "";
+      position: absolute;
+      left: 0; top: 0.58em;
+      width: 5px; height: 5px;
+      border-radius: 50%;
+      background: var(--accent);
+    }
+    .proj-foot {
+      margin-top: auto;
+      padding-top: 0.8rem;
+      border-top: 1px solid #EFEBE3;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.6rem;
+    }
+    .tag-row { display: flex; flex-wrap: wrap; gap: 0.35rem; }
+    .chip {
+      font-size: 0.74rem;
+      font-weight: 600;
+      padding: 0.2rem 0.55rem;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      color: var(--navy-mid);
+    }
+    .open-btn {
+      background: none;
+      border: none;
+      color: var(--navy);
+      font-size: 0.84rem;
+      font-weight: 700;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.3rem;
+      padding: 0.25rem 0;
+    }
+    .open-btn:hover { color: var(--accent); }
+
+    /* Inline Visual Widgets */
+    .viz-panel {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1rem;
+    }
+    .viz-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.5rem;
+      margin-bottom: 0.65rem;
+    }
+    .viz-title {
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--navy);
+    }
+    .fx-toggle {
+      display: inline-flex;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 7px;
+      overflow: hidden;
+    }
+    .fx-toggle button {
+      border: none;
+      background: transparent;
+      padding: 0.22rem 0.52rem;
+      font-size: 0.72rem;
+      font-weight: 700;
+      color: var(--muted);
+      cursor: pointer;
+    }
+    .fx-toggle button.active {
+      background: var(--navy);
+      color: #fff;
+    }
+    .mini-metrics {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 0.5rem;
+      margin-bottom: 0.7rem;
+    }
+    .mini-m {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 0.5rem 0.6rem;
+    }
+    .mini-m .v {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-weight: 800;
+      font-size: 0.98rem;
+      color: var(--navy);
+    }
+    .mini-m .k { font-size: 0.68rem; color: var(--muted); }
+    .viz-caption {
+      font-size: 0.71rem;
+      color: var(--muted);
+      margin-top: 0.45rem;
+    }
+
+    /* Bar chart inside AIGC card */
+    .bar-list { display: grid; gap: 0.42rem; margin-top: 0.45rem; }
+    .bar-row {
+      display: grid;
+      grid-template-columns: 82px 1fr 40px;
+      align-items: center;
+      gap: 0.55rem;
+      font-size: 0.76rem;
+    }
+    .bar-track {
+      height: 8px;
+      background: #E5E1D8;
+      border-radius: 99px;
+      overflow: hidden;
+    }
+    .bar-fill {
+      height: 100%;
+      background: var(--navy);
+      border-radius: 99px;
+    }
+    .bar-fill.accent { background: var(--accent); }
+    .bar-val { text-align: right; font-weight: 700; color: var(--navy); }
+
+    /* Timeline inside Bombay Sweets card */
+    .era-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 0.5rem;
+      margin-top: 0.4rem;
+    }
+    .era {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-top: 3px solid var(--navy);
+      border-radius: 8px;
+      padding: 0.55rem 0.6rem;
+    }
+    .era.gold { border-top-color: var(--accent); }
+    .era-yr { font-size: 0.69rem; font-weight: 800; color: var(--accent); }
+    .era-txt { font-size: 0.73rem; color: var(--text); margin-top: 0.15rem; line-height: 1.35; }
+
+    /* Experience, Education & Leadership */
+    .two-col {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1.4rem;
+    }
+    .panel {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.4rem;
+    }
+    .panel.white { background: var(--surface); }
+    .panel h3 {
+      font-size: 1.05rem;
+      font-weight: 800;
+      margin-bottom: 1rem;
+      padding-bottom: 0.55rem;
+      border-bottom: 1px solid var(--border);
+    }
+    .item {
+      padding-bottom: 0.95rem;
+      margin-bottom: 0.95rem;
+      border-bottom: 1px dashed #DED7CB;
+    }
+    .item:last-child {
+      padding-bottom: 0; margin-bottom: 0; border-bottom: none;
+    }
+    .item-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 0.75rem;
+      font-weight: 700;
+      font-size: 0.95rem;
+      color: var(--navy);
+    }
+    .item-date {
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--accent);
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .item-sub {
+      font-size: 0.84rem;
+      color: var(--muted);
+      font-weight: 500;
+      margin: 0.12rem 0 0.35rem;
+    }
+    .item-desc { font-size: 0.855rem; color: #344052; }
+
+    /* Skills & Certs */
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.15rem;
+    }
+    .skill-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.25rem;
+      box-shadow: var(--shadow-sm);
+    }
+    .skill-box h4 {
+      font-size: 0.94rem;
+      font-weight: 800;
+      margin-bottom: 0.7rem;
+      display: flex;
+      align-items: center;
+      gap: 0.45rem;
+    }
+    .skill-dot {
+      width: 8px; height: 8px; border-radius: 2px; background: var(--accent);
+    }
+    .cert-list { list-style: none; display: grid; gap: 0.52rem; font-size: 0.85rem; }
+    .cert-list strong { color: var(--navy); display: block; }
+    .cert-list span { color: var(--muted); font-size: 0.78rem; }
+
+    /* Contact */
+    .contact-band {
+      background: var(--navy);
+      color: #fff;
+      border-radius: 18px;
+      padding: 2.2rem 2rem;
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 1.8rem;
+      align-items: center;
+    }
+    .contact-band h2 { color: #fff; font-size: clamp(1.4rem, 2.5vw, 1.85rem); margin-bottom: 0.55rem; }
+    .contact-band p { color: #CFD9E8; font-size: 0.94rem; max-width: 52ch; }
+    .contact-links { display: grid; gap: 0.65rem; }
+    .c-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      background: rgba(255, 255, 255, 0.07);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      border-radius: 10px;
+      padding: 0.7rem 0.95rem;
+      font-size: 0.88rem;
+      transition: background 0.18s;
+    }
+    .c-row:hover { background: rgba(255, 255, 255, 0.13); }
+    .c-row small { color: #D7C299; font-weight: 600; font-size: 0.73rem; display: block; }
+    .copy-mini {
+      background: rgba(185, 132, 47, 0.22);
+      border: 1px solid rgba(224, 182, 106, 0.5);
+      color: #F8E5C0;
+      font-size: 0.72rem;
+      font-weight: 700;
+      padding: 0.25rem 0.55rem;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+
+    footer.site-foot {
+      padding: 1.8rem 0 2.4rem;
+      font-size: 0.82rem;
+      color: var(--muted);
+      text-align: center;
+    }
+
+    /* Modal */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 80;
+      background: rgba(10, 22, 39, 0.62);
+      backdrop-filter: blur(4px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 1rem;
+    }
+    .modal-backdrop.open { display: flex; }
+    .modal-card {
+      background: var(--surface);
+      border-radius: 16px;
+      width: min(680px, 100%);
+      max-height: 88vh;
+      overflow-y: auto;
+      padding: 1.65rem;
+      box-shadow: 0 24px 60px rgba(10, 22, 39, 0.35);
+      border-top: 4px solid var(--navy);
+    }
+    .modal-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 1rem;
+      margin-bottom: 0.85rem;
+    }
+    .close-modal {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      width: 34px;
+      height: 34px;
+      border-radius: 8px;
+      font-size: 1.2rem;
+      cursor: pointer;
+      color: var(--navy);
+      flex-shrink: 0;
+    }
+    .modal-body h4 {
+      font-size: 0.84rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--accent);
+      margin: 1.1rem 0 0.4rem;
+    }
+    .modal-body p, .modal-body li { font-size: 0.9rem; color: #344052; }
+    .modal-body ul { padding-left: 1.15rem; display: grid; gap: 0.35rem; }
+    .disclosure-box {
+      margin-top: 1.1rem;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-left: 3px solid var(--accent);
+      border-radius: 8px;
+      padding: 0.75rem 0.9rem;
+      font-size: 0.82rem;
+      color: var(--muted);
+    }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      bottom: 1.4rem;
+      left: 50%;
+      transform: translateX(-50%) translateY(20px);
+      background: var(--navy);
+      color: #fff;
+      padding: 0.58rem 1.05rem;
+      border-radius: 999px;
+      font-size: 0.84rem;
+      font-weight: 600;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.2s, transform 0.2s;
+      z-index: 90;
+      box-shadow: var(--shadow-md);
+    }
+    .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+
+    @media (max-width: 900px) {
+      .hero-grid, .proj-card.featured, .two-col, .contact-band { grid-template-columns: 1fr; }
+      .proj-card.featured { grid-column: span 1; }
+      .project-grid, .skills-grid { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 720px) {
+      nav.links {
+        display: none;
+        position: absolute;
+        top: 64px; left: 0; right: 0;
+        background: var(--surface);
+        border-bottom: 1px solid var(--border);
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 1rem 1.25rem 1.25rem;
+        gap: 0.85rem;
+      }
+      nav.links.open { display: flex; }
+      .menu-btn { display: inline-flex; }
+      .era-grid { grid-template-columns: 1fr; }
+      .mini-metrics { grid-template-columns: 1fr; }
+      .contact-band { padding: 1.65rem 1.35rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="site-nav">
+    <div class="container nav-inner">
+      <a href="#top" class="brand">
+        <span class="brand-mark">TA</span>
+        <span>Taher Ahmed</span>
+      </a>
+      <button class="menu-btn" id="menuBtn" aria-label="Toggle navigation" aria-expanded="false">Menu</button>
+      <nav class="links" id="navLinks">
+        <a href="#projects">Projects</a>
+        <a href="#background">Experience &amp; Education</a>
+        <a href="#skills">Tools &amp; Certifications</a>
+        <a href="#contact" class="nav-cta">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="status-pill">
+            <span class="status-dot"></span>
+            Available Immediately &middot; Dhaka, Bangladesh
+          </div>
+          <h1>Marketing &amp; Brand Insights, <span>Backed by Real Data.</span></h1>
+          <p class="hero-sub">
+            Final-semester BBA in Marketing (Minor in MIS) candidate at <strong>East West University</strong> with all 120 credits complete (BUS 499 internship remaining). I turn retail pricing audits, consumer surveys, and category modeling into crisp FMCG and digital marketing decisions.
+          </p>
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">Explore Case Studies</a>
+            <a href="https://linkedin.com/in/taher0ahmed1joy" target="_blank" rel="noopener noreferrer" class="btn btn-outline">LinkedIn Profile</a>
+            <a href="#contact" class="btn btn-ghost">Get in Touch &rarr;</a>
+          </div>
+          <div class="meta-strip tabular">
+            <span><strong>CGPA:</strong> 3.19 / 4.00</span>
+            <span><strong>Degree:</strong> Expected Jan 2027</span>
+            <span><strong>Honor:</strong> Medha Lalon Scholarship</span>
+          </div>
+        </div>
+
+        <aside class="pitch-card" aria-label="Portfolio highlights">
+          <div class="pitch-label">At a Glance &middot; Verified Highlights</div>
+          <div class="kpi-grid tabular">
+            <div class="kpi-box">
+              <div class="kpi-val">BDT 750 Cr</div>
+              <div class="kpi-lbl">FMCG shampoo market modeled across 4 channels</div>
+            </div>
+            <div class="kpi-box">
+              <div class="kpi-val">n = 300</div>
+              <div class="kpi-lbl">Dhaka survey analyzed via IBM SPSS 27 (TAM)</div>
+            </div>
+            <div class="kpi-box">
+              <div class="kpi-val">8 Events</div>
+              <div class="kpi-lbl">Inter-university club competitions (350+ total participants)</div>
+            </div>
+            <div class="kpi-box">
+              <div class="kpi-val">+30%</div>
+              <div class="kpi-lbl">Average score lift tutoring 30 SSC students (2023)</div>
+            </div>
+          </div>
+          <div class="pitch-foot">
+            <span>Focus: Brand, FMCG &amp; Consumer Analytics</span>
+            <span>Open to Full-Time Intern</span>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section class="block" id="projects">
+      <div class="container">
+        <div class="sec-head">
+          <div>
+            <div class="eyebrow">Selected Work</div>
+            <h2>Projects &amp; Case Studies</h2>
+            <p class="sec-note">Every project below is clearly labeled as a self-built model, course research study, hypothetical concept, or industry case study for full transparency.</p>
+          </div>
+          <div class="filter-bar" role="tablist" aria-label="Filter projects">
+            <button class="pill active" data-filter="all">All (4)</button>
+            <button class="pill" data-filter="data">Market &amp; Data</button>
+            <button class="pill" data-filter="brand">Brand &amp; IMC</button>
+            <button class="pill" data-filter="case">Case Study</button>
+          </div>
+        </div>
+
+        <div class="project-grid" id="projectGrid">
+          <!-- Featured Project 1: Anti-Dandruff Shampoo Dashboard -->
+          <article class="proj-card featured" data-cat="data">
+            <div style="display:flex; flex-direction:column; gap:0.85rem;">
+              <div class="proj-top">
+                <span class="badge badge-model">Self-Built Market Model</span>
+                <span class="proj-date">2025 &ndash; 2036 Horizon</span>
+              </div>
+              <h3>Bangladesh Anti-Dandruff Shampoo Market Intelligence Dashboard</h3>
+              <p class="proj-desc">
+                Built an interactive Excel &amp; Power BI market model sizing Bangladesh's anti-dandruff shampoo category across 4 regions and 4 trade channels (General Trade, Pharmacy, Modern Trade, E-Commerce), calibrated to public Mordor Intelligence benchmarks with live FX conversion.
+              </p>
+              <ul class="proj-bullets">
+                <li>Mapped brand share shifts during the <strong>Oct 2025 &ndash; Oct 2026 P&amp;G/IBL supply disruption</strong> (Head &amp; Shoulders <strong>&minus;540 bps</strong> contraction) using a BCG growth-share matrix and scorecard.</li>
+                <li>Audited live retail shelf prices and SKU listings across <strong>Chaldal, Shajgoj, Daraz, and MedEx BD</strong>.</li>
+              </ul>
+              <div class="proj-foot">
+                <div class="tag-row">
+                  <span class="chip">Excel</span>
+                  <span class="chip">Power BI</span>
+                  <span class="chip">BCG Matrix</span>
+                  <span class="chip">Price Auditing</span>
+                </div>
+                <button class="open-btn" data-modal="shampoo">View Breakdown &rarr;</button>
+              </div>
+            </div>
+
+            <div class="viz-panel">
+              <div class="viz-head">
+                <span class="viz-title">Category Forecast &amp; Base-Year FX View</span>
+                <div class="fx-toggle" role="group" aria-label="Currency toggle">
+                  <button type="button" class="active" data-fx="bdt">BDT Cr</button>
+                  <button type="button" data-fx="usd">USD $M</button>
+                </div>
+              </div>
+              <div class="mini-metrics tabular">
+                <div class="mini-m">
+                  <div class="v" id="fxMarket">750.0 Cr</div>
+                  <div class="k">Base Category Size</div>
+                </div>
+                <div class="mini-m">
+                  <div class="v">+8.6% / 8.1%</div>
+                  <div class="k">YoY / CAGR to 2036</div>
+                </div>
+                <div class="mini-m">
+                  <div class="v">&minus;540 bps</div>
+                  <div class="k">H&amp;S Shock Shift</div>
+                </div>
+              </div>
+              <svg id="cagrSvg" viewBox="0 0 420 145" width="100%" aria-label="Illustrative 8.1 percent CAGR projection from 750 Cr base through 2036">
+                <defs>
+                  <linearGradient id="areaGrad" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#0F223D" stop-opacity="0.16" />
+                    <stop offset="100%" stop-color="#0F223D" stop-opacity="0.01" />
+                  </linearGradient>
+                </defs>
+                <line x1="42" y1="117" x2="404" y2="117" stroke="#D8D1C6" stroke-width="1" />
+                <line x1="42" y1="18" x2="42" y2="117" stroke="#D8D1C6" stroke-width="1" />
+                <polygon points="42.0,117.0 42.0,109.1 74.9,104.3 107.8,99.1 140.7,93.4 173.6,87.4 206.5,80.8 239.5,73.7 272.4,66.0 305.3,57.7 338.2,48.7 371.1,39.1 404.0,28.6 404.0,117.0" fill="url(#areaGrad)" />
+                <polyline points="42.0,109.1 74.9,104.3 107.8,99.1 140.7,93.4 173.6,87.4 206.5,80.8 239.5,73.7 272.4,66.0 305.3,57.7 338.2,48.7 371.1,39.1 404.0,28.6" fill="none" stroke="#0F223D" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" />
+                <circle cx="42.0" cy="109.1" r="3.5" fill="#B9842F" stroke="#FFFFFF" stroke-width="1.5"/><circle cx="140.7" cy="93.4" r="3.5" fill="#B9842F" stroke="#FFFFFF" stroke-width="1.5"/><circle cx="239.5" cy="73.7" r="3.5" fill="#B9842F" stroke="#FFFFFF" stroke-width="1.5"/><circle cx="338.2" cy="48.7" r="3.5" fill="#B9842F" stroke="#FFFFFF" stroke-width="1.5"/><circle cx="404.0" cy="28.6" r="3.5" fill="#B9842F" stroke="#FFFFFF" stroke-width="1.5"/>
+                <text x="42.0" y="137" text-anchor="start" font-size="9.5" fill="#5A6475">2025</text><text x="42.0" y="101.1" text-anchor="start" font-size="8.8" font-weight="600" fill="#0F223D" class="pt-lbl" data-bdt="750" data-usd="60.4">750</text><text x="140.7" y="137" text-anchor="middle" font-size="9.5" fill="#5A6475">2028</text><text x="140.7" y="85.4" text-anchor="middle" font-size="8.8" font-weight="600" fill="#0F223D" class="pt-lbl" data-bdt="947" data-usd="76.3">947</text><text x="239.5" y="137" text-anchor="middle" font-size="9.5" fill="#5A6475">2031</text><text x="239.5" y="65.7" text-anchor="middle" font-size="8.8" font-weight="600" fill="#0F223D" class="pt-lbl" data-bdt="1197" data-usd="96.4">1197</text><text x="338.2" y="137" text-anchor="middle" font-size="9.5" fill="#5A6475">2034</text><text x="338.2" y="40.7" text-anchor="middle" font-size="8.8" font-weight="600" fill="#0F223D" class="pt-lbl" data-bdt="1512" data-usd="121.8">1512</text><text x="404.0" y="137" text-anchor="end" font-size="9.5" fill="#5A6475">2036</text><text x="404.0" y="19.6" text-anchor="end" font-size="8.8" font-weight="600" fill="#0F223D" class="pt-lbl" data-bdt="1767" data-usd="142.3">1767</text>
+                <text x="36" y="24" text-anchor="end" font-size="8.5" fill="#5A6475" id="yAxisTop">1,900</text>
+                <text x="36" y="117" text-anchor="end" font-size="8.5" fill="#5A6475" id="yAxisBot">650</text>
+              </svg>
+              <div class="viz-caption" id="fxCaption">
+                Illustrative compounding curve at 8.1% CAGR from BDT 750.0 Cr base (implied FX: ~124.2 BDT/USD).
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2: AIGC Digital Retail Research -->
+          <article class="proj-card" data-cat="data">
+            <div class="proj-top">
+              <span class="badge badge-research">Course Research &middot; n = 300</span>
+              <span class="proj-date">Dec 2026</span>
+            </div>
+            <h3>AIGC in Digital Retail: Consumer Behavioral Intention</h3>
+            <p class="proj-desc">
+              Executed the full study pipeline independently in Dhaka using the Technology Acceptance Model (TAM) and IBM SPSS 27 regression to test how AI-generated content shapes online shopper attitude and purchase intent.
+            </p>
+            <div class="viz-panel">
+              <div class="viz-head">
+                <span class="viz-title">Respondent Platform Split (n = 300)</span>
+                <span style="font-size:0.71rem; font-weight:700; color:#196244;">Attitude &rarr; BI: &beta; = 0.663</span>
+              </div>
+              <div class="bar-list tabular">
+                <div class="bar-row"><span>Daraz</span><div class="bar-track"><div class="bar-fill" style="width:29.7%"></div></div><span class="bar-val">29.7%</span></div>
+                <div class="bar-row"><span>F-Commerce</span><div class="bar-track"><div class="bar-fill accent" style="width:29.0%"></div></div><span class="bar-val">29.0%</span></div>
+                <div class="bar-row"><span>Other</span><div class="bar-track"><div class="bar-fill" style="width:20.0%; opacity:0.55"></div></div><span class="bar-val">20.0%</span></div>
+                <div class="bar-row"><span>Chaldal</span><div class="bar-track"><div class="bar-fill" style="width:11.3%"></div></div><span class="bar-val">11.3%</span></div>
+                <div class="bar-row"><span>Shajgoj</span><div class="bar-track"><div class="bar-fill" style="width:10.0%"></div></div><span class="bar-val">10.0%</span></div>
+              </div>
+              <div class="viz-caption">Perceived Usefulness (&beta; = 0.548) drove Attitude nearly 3&times; more than Ease of Use (&beta; = 0.192).</div>
+            </div>
+            <div class="proj-foot">
+              <div class="tag-row">
+                <span class="chip">IBM SPSS 27</span>
+                <span class="chip">TAM</span>
+                <span class="chip">Survey Design</span>
+              </div>
+              <button class="open-btn" data-modal="aigc">View Breakdown &rarr;</button>
+            </div>
+          </article>
+
+          <!-- Project 3: Zero Scoopy Ice Cream IMC -->
+          <article class="proj-card" data-cat="brand">
+            <div class="proj-top">
+              <span class="badge badge-concept">Hypothetical Concept</span>
+              <span class="proj-date">Brand Launch Plan</span>
+            </div>
+            <h3>Zero Scoopy Ice Cream &mdash; 360&deg; IMC &amp; Launch Plan</h3>
+            <p class="proj-desc">
+              Designed an end-to-end brand positioning and Go-To-Market launch concept for a better-for-you ice cream entrant targeting urban Dhaka consumers.
+            </p>
+            <ul class="proj-bullets">
+              <li>Defined core shopper personas, positioning statement, and accessible pricing tier structure.</li>
+              <li>Mapped integrated rollout combining digital storytelling, modern trade sampling, and university campus activations.</li>
+            </ul>
+            <div class="viz-panel" style="margin-top:0.15rem;">
+              <div class="viz-title" style="margin-bottom:0.4rem;">3-Pillar Rollout Architecture</div>
+              <div class="era-grid">
+                <div class="era"><div class="era-yr">01 &middot; DIGITAL</div><div class="era-txt">Short-form storytelling &amp; awareness hooks</div></div>
+                <div class="era gold"><div class="era-yr">02 &middot; RETAIL</div><div class="era-txt">Modern trade point-of-sale sampling</div></div>
+                <div class="era"><div class="era-yr">03 &middot; CAMPUS</div><div class="era-txt">Youth trial activations in Dhaka</div></div>
+              </div>
+            </div>
+            <div class="proj-foot">
+              <div class="tag-row">
+                <span class="chip">Positioning</span>
+                <span class="chip">360&deg; IMC</span>
+                <span class="chip">Personas</span>
+              </div>
+              <button class="open-btn" data-modal="zeroscoopy">View Breakdown &rarr;</button>
+            </div>
+          </article>
+
+          <!-- Project 4: Bombay Sweets Supply Chain Case Study -->
+          <article class="proj-card featured" data-cat="case" style="grid-template-columns: 1.05fr 0.95fr;">
+            <div style="display:flex; flex-direction:column; gap:0.85rem;">
+              <div class="proj-top">
+                <span class="badge badge-case">FMCG Case Study</span>
+                <span class="proj-date">1948 &ndash; 2020s</span>
+              </div>
+              <h3>Bombay Sweets: FMCG Supply Chain Evolution in Bangladesh</h3>
+              <p class="proj-desc">
+                Analyzed how one of Bangladesh's oldest snack brands scaled from local distribution into a vertically integrated FMCG value chain balancing mass affordability with product differentiation.
+              </p>
+              <div class="proj-foot">
+                <div class="tag-row">
+                  <span class="chip">FMCG Value Chain</span>
+                  <span class="chip">Backward Integration</span>
+                  <span class="chip">Pricing Strategy</span>
+                </div>
+                <button class="open-btn" data-modal="bombay">View Breakdown &rarr;</button>
+              </div>
+            </div>
+            <div class="viz-panel">
+              <div class="viz-title" style="margin-bottom:0.5rem;">Three Eras of Integration</div>
+              <div class="era-grid">
+                <div class="era">
+                  <div class="era-yr">1948 &ndash; 1970s</div>
+                  <div class="era-txt">Local distribution footprint built across Bangladesh.</div>
+                </div>
+                <div class="era gold">
+                  <div class="era-yr">1980s &ndash; 1990s</div>
+                  <div class="era-txt">Backward integration via Bombay Agro Ltd. &amp; Tricepack Ltd.</div>
+                </div>
+                <div class="era">
+                  <div class="era-yr">2000s &ndash; 2020s</div>
+                  <div class="era-txt">End-to-end chain across 20+ product lines &amp; ~40 export markets.</div>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Background: Experience, Leadership, Education -->
+    <section class="block alt" id="background">
+      <div class="container">
+        <div class="sec-head">
+          <div>
+            <div class="eyebrow">Background</div>
+            <h2>Experience, Leadership &amp; Education</h2>
+          </div>
+        </div>
+        <div class="two-col">
+          <div class="panel">
+            <h3>Work Experience &amp; Campus Leadership</h3>
+            <div class="item">
+              <div class="item-head">
+                <span>English &amp; Finance Tutor (Part-Time)</span>
+                <span class="item-date tabular">Jan &ndash; Dec 2023</span>
+              </div>
+              <div class="item-sub">Maga Mind Academic Coaching Center, Dhaka</div>
+              <p class="item-desc">Mentored 30 SSC students using structured study plans and systematic score tracking, raising average student scores by 30%.</p>
+            </div>
+            <div class="item">
+              <div class="item-head">
+                <span>Associate Member</span>
+                <span class="item-date tabular">2024 &ndash; 2026</span>
+              </div>
+              <div class="item-sub">EWU Creative Marketing Club</div>
+              <p class="item-desc">Pitched sponsors, coordinated participant outreach, and executed event-day brand activations across 5 inter-university competitions (200+ participants).</p>
+            </div>
+            <div class="item">
+              <div class="item-head">
+                <span>Associate Member</span>
+                <span class="item-date tabular">2024 &ndash; 2026</span>
+              </div>
+              <div class="item-sub">EWU Business Club</div>
+              <p class="item-desc">Managed planning timelines and on-ground logistics for 3 inter-university competitions involving 150 participants.</p>
+            </div>
+            <div class="item">
+              <div class="item-head">
+                <span>Volunteer</span>
+                <span class="item-date tabular">2022 &ndash; 2024</span>
+              </div>
+              <div class="item-sub">Humanity First, Dhaka</div>
+              <p class="item-desc">Handled grassroots outreach, field logistics, and volunteer coordination across 5 community service projects.</p>
+            </div>
+          </div>
+
+          <div class="panel">
+            <h3>Education</h3>
+            <div class="item">
+              <div class="item-head">
+                <span>East West University, Dhaka</span>
+                <span class="item-date tabular">Expected Jan 2027</span>
+              </div>
+              <div class="item-sub">BBA in Marketing (Minor in MIS) &middot; CGPA: 3.19 / 4.00</div>
+              <p class="item-desc">All 120 coursework credits completed; only the BUS 499 internship remains. Recipient of the <strong>Medha Lalon Scholarship</strong>.</p>
+            </div>
+            <div class="item">
+              <div class="item-head">
+                <span>Barrister Jamiruddin Sarkar College, Dhaka</span>
+                <span class="item-date tabular">2021</span>
+              </div>
+              <div class="item-sub">Higher Secondary Certificate (HSC) &middot; GPA: 4.66 / 5.00</div>
+            </div>
+            <div class="item" style="background:var(--surface); border:1px solid var(--border); border-radius:10px; padding:0.9rem 1rem; margin-top:0.4rem;">
+              <div style="font-size:0.74rem; font-weight:700; text-transform:uppercase; letter-spacing:0.08em; color:var(--accent); margin-bottom:0.25rem;">Target Roles</div>
+              <p class="item-desc">Marketing &amp; Brand Management Intern, Consumer Analytics, Digital Marketing, Trade Marketing, and Consumertech / E-Commerce Operations roles in Dhaka.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tools, Methods & Certifications -->
+    <section class="block" id="skills">
+      <div class="container">
+        <div class="sec-head">
+          <div>
+            <div class="eyebrow">Capabilities</div>
+            <h2>Tools, Methods &amp; Certifications</h2>
+          </div>
+        </div>
+        <div class="skills-grid">
+          <div class="skill-box">
+            <h4><span class="skill-dot"></span>Tools &amp; Platforms</h4>
+            <div class="tag-row">
+              <span class="chip">Microsoft Excel</span>
+              <span class="chip">Power BI</span>
+              <span class="chip">IBM SPSS 27</span>
+              <span class="chip">PowerPoint</span>
+              <span class="chip">Canva</span>
+              <span class="chip">Google Analytics (GA4)</span>
+              <span class="chip">Google Ads Search</span>
+              <span class="chip">Meta / Facebook Ads</span>
+              <span class="chip">GenAI Research Tools</span>
+            </div>
+          </div>
+          <div class="skill-box">
+            <h4><span class="skill-dot"></span>Analytical Methods</h4>
+            <div class="tag-row">
+              <span class="chip">Market Sizing</span>
+              <span class="chip">Retail Price Auditing</span>
+              <span class="chip">BCG Growth-Share Matrix</span>
+              <span class="chip">TAM Regression</span>
+              <span class="chip">Survey Design</span>
+              <span class="chip">Competitive Benchmarking</span>
+              <span class="chip">Sales Forecasting</span>
+              <span class="chip">360&deg; IMC Planning</span>
+            </div>
+          </div>
+          <div class="skill-box">
+            <h4><span class="skill-dot"></span>Certifications</h4>
+            <ul class="cert-list">
+              <li>
+                <strong>Google Ads Search</strong>
+                <span>Google &middot; June 2026</span>
+              </li>
+              <li>
+                <strong>Sales Forecasting</strong>
+                <span>HP LIFE &middot; May 2026</span>
+              </li>
+              <li>
+                <strong>Facebook Marketing &amp; AI-Powered Communication</strong>
+                <span>Grameenphone Academy &middot; 2026</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="block" id="contact" style="padding-top:0.5rem;">
+      <div class="container">
+        <div class="contact-band">
+          <div>
+            <div class="eyebrow" style="color:#E0B66A;">Get in Touch</div>
+            <h2>Ready to contribute full-time in Dhaka.</h2>
+            <p>All 120 BBA credits are complete with immediate availability for internships in Marketing, Brand Management, Digital, or Consumer Operations. Supporting files (SPSS output tables, Excel dashboard workbook, and concept deck) are available on request.</p>
+          </div>
+          <div class="contact-links">
+            <div class="c-row">
+              <a href="mailto:taherahmedjoy66@gmail.com">
+                <small>Email</small>
+                <span>taherahmedjoy66@gmail.com</span>
+              </a>
+              <button type="button" class="copy-mini" id="copyEmailBtn">Copy</button>
+            </div>
+            <a class="c-row" href="tel:+8801310199880">
+              <div>
+                <small>Phone</small>
+                <span class="tabular">013 101 99880</span>
+              </div>
+              <span style="color:#E0B66A; font-weight:700;">&rarr;</span>
+            </a>
+            <a class="c-row" href="https://linkedin.com/in/taher0ahmed1joy" target="_blank" rel="noopener noreferrer">
+              <div>
+                <small>LinkedIn</small>
+                <span>linkedin.com/in/taher0ahmed1joy</span>
+              </div>
+              <span style="color:#E0B66A; font-weight:700;">&rarr;</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-foot">
+    <div class="container">
+      Taher Ahmed &middot; Marketing &amp; Brand Management Portfolio &middot; Dhaka, Bangladesh &middot; References available upon request.
+    </div>
+  </footer>
+
+  <!-- Detail Modal -->
+  <div class="modal-backdrop" id="modalBackdrop" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-card">
+      <div class="modal-top">
+        <div>
+          <span class="badge badge-model" id="modalBadge">Label</span>
+          <h3 id="modalTitle" style="margin-top:0.45rem; font-size:1.3rem;">Project Title</h3>
+        </div>
+        <button type="button" class="close-modal" id="closeModal" aria-label="Close modal">&times;</button>
+      </div>
+      <div class="modal-body" id="modalBody"></div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite">Email copied</div>
+
+  <script>
+    // Mobile nav
+    const menuBtn = document.getElementById('menuBtn');
+    const navLinks = document.getElementById('navLinks');
+    menuBtn.addEventListener('click', () => {
+      const open = navLinks.classList.toggle('open');
+      menuBtn.setAttribute('aria-expanded', open);
+    });
+    navLinks.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+      navLinks.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded', 'false');
+    }));
+
+    // Project filters
+    const pills = document.querySelectorAll('.filter-bar .pill');
+    const cards = document.querySelectorAll('#projectGrid .proj-card');
+    pills.forEach(p => p.addEventListener('click', () => {
+      pills.forEach(x => x.classList.remove('active'));
+      p.classList.add('active');
+      const f = p.dataset.filter;
+      cards.forEach(c => {
+        c.style.display = (f === 'all' || c.dataset.cat === f) ? '' : 'none';
+      });
+    }));
+
+    // FX Toggle inside Shampoo Dashboard widget
+    const fxBtns = document.querySelectorAll('.fx-toggle button');
+    const fxMarket = document.getElementById('fxMarket');
+    const fxCaption = document.getElementById('fxCaption');
+    const yAxisTop = document.getElementById('yAxisTop');
+    const yAxisBot = document.getElementById('yAxisBot');
+    fxBtns.forEach(btn => btn.addEventListener('click', () => {
+      fxBtns.forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      const isUsd = btn.dataset.fx === 'usd';
+      document.querySelectorAll('.pt-lbl').forEach(el => {
+        el.textContent = isUsd ? '$' + el.dataset.usd : el.dataset.bdt;
+      });
+      if (isUsd) {
+        fxMarket.textContent = '$60.4M';
+        fxCaption.textContent = 'Illustrative 8.1% CAGR trajectory converted at implied ~124.2 BDT/USD (values in USD $M).';
+        yAxisTop.textContent = '$153M';
+        yAxisBot.textContent = '$52M';
+      } else {
+        fxMarket.textContent = '750.0 Cr';
+        fxCaption.textContent = 'Illustrative compounding curve at 8.1% CAGR from BDT 750.0 Cr base (implied FX: ~124.2 BDT/USD).';
+        yAxisTop.textContent = '1,900';
+        yAxisBot.textContent = '650';
+      }
+    }));
+
+    // Copy email
+    const copyBtn = document.getElementById('copyEmailBtn');
+    const toast = document.getElementById('toast');
+    let toastTimer;
+    function showToast(msg) {
+      toast.textContent = msg;
+      toast.classList.add('show');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => toast.classList.remove('show'), 2200);
+    }
+    copyBtn.addEventListener('click', async () => {
+      try {
+        await navigator.clipboard.writeText('taherahmedjoy66@gmail.com');
+        showToast('Copied taherahmedjoy66@gmail.com');
+      } catch {
+        showToast('Email: taherahmedjoy66@gmail.com');
+      }
+    });
+
+    // Modal Data
+    const projectDetails = {
+      shampoo: {
+        badge: 'Self-Built Market Model',
+        badgeClass: 'badge badge-model',
+        title: 'Bangladesh Anti-Dandruff Shampoo Market Dashboard (2025–2036)',
+        html: `
+          <p>A self-built FMCG market intelligence dashboard in Excel and Power BI designed to model category growth, channel mix, and competitive pricing shifts in Bangladesh's anti-dandruff shampoo segment.</p>
+          <h4>Scope &amp; Verified Numbers</h4>
+          <ul>
+            <li><strong>Base Category Size:</strong> BDT 750.0 Cr ($60.4M), growing +8.6% YoY with an 8.1% projected CAGR through 2036.</li>
+            <li><strong>Calibration &amp; Segmentation:</strong> Anchored to public Mordor Intelligence benchmarks with live FX conversion and cross-filtering across 4 regions and 4 trade channels (General Trade, Pharmacy, Modern Trade, E-Commerce).</li>
+            <li><strong>Competitive Disruption Tracking:</strong> Mapped share shifts during the Oct 2025–Oct 2026 P&amp;G/IBL supply disruption (Head &amp; Shoulders &minus;540 bps contraction) via a BCG growth-share matrix and scorecard.</li>
+            <li><strong>Live Shelf-Price Auditing:</strong> Collected SKU details, pricing, and category classifications from Chaldal, Shajgoj, Daraz, and MedEx BD.</li>
+          </ul>
+          <div class="disclosure-box"><strong>Data Transparency:</strong> Market sizing and growth figures are modeled from publicly available benchmarks and live e-commerce listings—not proprietary client sales data. Raw Excel/Power BI screenshots can be shared during interviews.</div>
+        `
+      },
+      aigc: {
+        badge: 'Course Research · n = 300',
+        badgeClass: 'badge badge-research',
+        title: 'AIGC in Digital Retail: Consumer Behavioral Intention',
+        html: `
+          <p>Primary quantitative study completed in Dhaka (December 2026) exploring how AI-generated content (AIGC) influences online shoppers' attitudes and purchase intent using the Technology Acceptance Model (TAM).</p>
+          <h4>Workflow &amp; Key Results</h4>
+          <ul>
+            <li><strong>Independent Execution:</strong> Handled questionnaire setup, 300-respondent Dhaka data collection, cleaning, and statistical analysis in IBM SPSS 27.</li>
+            <li><strong>TAM Regression Weights:</strong> Perceived Usefulness &rarr; Attitude (<strong>&beta; = 0.548</strong>) had nearly 3&times; the impact of Perceived Ease of Use &rarr; Attitude (<strong>&beta; = 0.192</strong>); Attitude strongly predicted Behavioral Intention (<strong>&beta; = 0.663</strong>).</li>
+            <li><strong>Platform Distribution (n = 300):</strong> Daraz (29.7%), F-Commerce (29.0%), Chaldal (11.3%), Shajgoj (10.0%), and Other platforms (20.0%).</li>
+          </ul>
+          <div class="disclosure-box"><strong>Key Takeaway for Brands:</strong> Dhaka shoppers care far more about whether AI-generated product content is practically useful (clear demos, honest comparisons, specs) than simply flashy or easy to scroll past.</div>
+        `
+      },
+      zeroscoopy: {
+        badge: 'Hypothetical Concept',
+        badgeClass: 'badge badge-concept',
+        title: 'Zero Scoopy Ice Cream — 360° IMC & Launch Plan',
+        html: `
+          <p>A hypothetical Go-To-Market and integrated marketing communications (IMC) concept built to demonstrate end-to-end brand launch thinking for a better-for-you ice cream brand in urban Dhaka.</p>
+          <h4>Deliverables Covered</h4>
+          <ul>
+            <li><strong>Strategy:</strong> Brand positioning, value proposition, and urban target shopper personas.</li>
+            <li><strong>Commercial Architecture:</strong> Entry-to-premium pricing tiers matched to modern trade and campus purchasing power.</li>
+            <li><strong>Activation Roadmap:</strong> Phased rollout integrating short-form digital storytelling, modern trade sampling, and university campus activations.</li>
+          </ul>
+          <div class="disclosure-box"><strong>Honesty Note:</strong> Zero Scoopy is a self-initiated hypothetical concept—no real brand spend or commercial sales figures are claimed.</div>
+        `
+      },
+      bombay: {
+        badge: 'FMCG Case Study',
+        badgeClass: 'badge badge-case',
+        title: 'Bombay Sweets: FMCG Supply Chain Evolution (1948–2020s)',
+        html: `
+          <p>Strategic value-chain case study tracing how Bombay Sweets sustained affordability and scale in Bangladesh's competitive FMCG snack market across seven decades.</p>
+          <h4>Three Evolutionary Phases</h4>
+          <ul>
+            <li><strong>1948–1970s (Distribution Foundation):</strong> Established local distribution networks across Bangladesh.</li>
+            <li><strong>1980s–1990s (Backward Integration):</strong> Controlled raw-material and packaging inputs via <strong>Bombay Agro Ltd.</strong> and <strong>Tricepack Ltd.</strong></li>
+            <li><strong>2000s–2020s (Integrated Value Chain):</strong> Scaled across 20+ product lines and ~40 export markets while balancing mass-market affordability with product differentiation.</li>
+          </ul>
+          <div class="disclosure-box"><strong>Source Basis:</strong> Compiled from academic coursework and publicly documented company history.</div>
+        `
+      }
+    };
+
+    const backdrop = document.getElementById('modalBackdrop');
+    const modalBadge = document.getElementById('modalBadge');
+    const modalTitle = document.getElementById('modalTitle');
+    const modalBody = document.getElementById('modalBody');
+    const closeBtn = document.getElementById('closeModal');
+
+    document.querySelectorAll('.open-btn').forEach(btn => btn.addEventListener('click', () => {
+      const d = projectDetails[btn.dataset.modal];
+      if (!d) return;
+      modalBadge.className = d.badgeClass;
+      modalBadge.textContent = d.badge;
+      modalTitle.textContent = d.title;
+      modalBody.innerHTML = d.html;
+      backdrop.classList.add('open');
+    }));
+
+    function closeModal() { backdrop.classList.remove('open'); }
+    closeBtn.addEventListener('click', closeModal);
+    backdrop.addEventListener('click', e => { if (e.target === backdrop) closeModal(); });
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') closeModal(); });
+  </script>
+</body>
+</html>
